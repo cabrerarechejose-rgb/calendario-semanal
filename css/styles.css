@@ -1,0 +1,47 @@
+table {
+    border: 3px dashed black;
+    border-spacing: 3px;
+}
+
+table th, td {
+    border-radius: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th {
+    background-color: #333333;
+    color: white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 25px;
+    padding-left: 25px;
+}
+
+td.block-hour {
+    background-color: #333333;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 25px;
+    padding-left: 25px;
+}
+
+td:not(.block-hour) {
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+td:nth-child(n+2):nth-child(odd) {
+    background-color: #D6EEEE;
+}
+
+td:nth-child(n+2):nth-child(even) {
+    background-color: #2747ff
+}
+
+tr:hover {
+    background-color: #bfffff;
+}
